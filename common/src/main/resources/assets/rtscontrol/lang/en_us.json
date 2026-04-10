@@ -1,0 +1,11 @@
+{
+  "rtscontrol.title": "RTS Control",
+  "rtscontrol.description": "Select and command entities like in an RTS game!",
+  "rtscontrol.key.select": "Select Entity",
+  "rtscontrol.key.move": "Move to Position",
+  "rtscontrol.message.selected": "Entity selected!",
+  "rtscontrol.message.deselected": "Entity deselected!",
+  "rtscontrol.message.moving": "Moving %d entities to target",
+  "rtscontrol.message.cleared": "Selection cleared",
+  "rtscontrol.message.no_selection": "No entities selected"
+}
